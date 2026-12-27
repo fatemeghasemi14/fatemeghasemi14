@@ -2,7 +2,7 @@
 <h3 align="center">QA Engineer | Test Automation</h3>
 
 
-### Industrial Engineer turned QA Engineer ✨
+### Industrial Engineer turned Software QA Engineer ✨
 
 Industrial Engineering taught me to look at systems as a whole, question
 every process and find where things can break. Today I bring that mindset
