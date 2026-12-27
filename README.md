@@ -1,13 +1,16 @@
 <h1 align="center">Hi 👋, I'm Fatemeh Ghasemi</h1>
 <h3 align="center">QA Engineer | Test Automation</h3>
 
-### Always learning, always testing ✨
 
-I'm a QA Engineer with 3+ years of experience, currently working in the
-capital market industry, where details really matter.
+### Industrial Engineer turned QA Engineer ✨
 
-What keeps me going is curiosity. I taught myself test automation,
-then got curious about how applications are built, and that brought me to Django.
+Industrial Engineering taught me to look at systems as a whole, question
+every process and find where things can break. Today I bring that mindset
+to software testing, with 3+ years of experience as a QA Engineer,
+currently in the capital market industry.
+
+Curiosity keeps me moving: I taught myself test automation, then wanted to
+know how applications are built, and that brought me to Django.
 
 ## 🧭 My journey
 `Manual Testing` → `Test Automation` → `Exploring Backend with Django`
