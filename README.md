@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Fatemeh 👋
 
-<!--
-**fatemeghasemi14/fatemeghasemi14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Always learning, always testing ✨
 
-Here are some ideas to get you started:
+I'm a QA Engineer with 3+ years of experience, currently working in the
+capital market industry, where details really matter.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+What keeps me going is curiosity. I taught myself test automation,
+then got curious about how applications are built, and that brought me to Django.
+
+## 🧭 My journey
+`Manual Testing` → `Test Automation` → `Exploring Backend with Django`
+
+## 🧰 My toolbox
+| Area | Tools |
+|---|---|
+| Automation | Playwright · Selenium · PyTest |
+| Language | Python |
+| API & Data | Postman · SQL |
+| Teamwork | Jira · Git |
+
+## 🎯 What's next
+Growing deeper in test automation and writing tests that teams can trust.
+
+## 📂 Take a look
+- [django-learning-journey](https://github.com/fatemeghasemi14/django-learning-journey): where my Django practice lives
+- [django-advance-blog](https://github.com/fatemeghasemi14/django-advance-blog): my advanced Django course project
+
+## 🤝 Let's connect
+I'm very active in the software testing community on
+[LinkedIn](https://www.linkedin.com/in/fateme-ghasemi). Come say hi!
+
+> Every bug is a chance to learn something new. 🐞
