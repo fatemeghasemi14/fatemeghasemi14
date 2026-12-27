@@ -1,4 +1,5 @@
-# Hi, I'm Fatemeh 👋
+<h1 align="center">Hi 👋, I'm Fatemeh Ghasemi</h1>
+<h3 align="center">QA Engineer | Test Automation</h3>
 
 ### Always learning, always testing ✨
 
